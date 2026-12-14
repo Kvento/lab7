@@ -1,0 +1,112 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f5f4;
+  color: #222;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.container {
+  width: min(950px, 92%);
+  margin: 40px auto;
+}
+
+h1 {
+  margin-bottom: 30px;
+}
+
+section {
+  background: white;
+  padding: 22px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 8%);
+}
+
+.server-row,
+#plant-form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+input {
+  padding: 10px 12px;
+  border: 1px solid #bbb;
+  border-radius: 7px;
+}
+
+#server-url {
+  flex: 1;
+  min-width: 250px;
+}
+
+#plant-name {
+  flex: 1;
+  min-width: 220px;
+}
+
+#plant-interval {
+  width: 130px;
+}
+
+button {
+  border: none;
+  padding: 10px 16px;
+  border-radius: 7px;
+  cursor: pointer;
+  background: #2f7d4a;
+  color: white;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.plants-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.plant-card {
+  border-left: 5px solid #2f7d4a;
+  background: #fafafa;
+  padding: 16px;
+  margin-top: 15px;
+  border-radius: 8px;
+}
+
+.plant-card h3 {
+  margin-top: 0;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.delete-button {
+  background: #b93a3a;
+}
+
+.success {
+  color: #20753b;
+}
+
+.error {
+  color: #b22f2f;
+}
+
+.message {
+  color: #666;
+}
